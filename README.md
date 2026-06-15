@@ -1,12 +1,12 @@
 # SMART EVENT MANAGEMENT & TICKET BOOKING SYSTEM
 
-## 2.1 Project Title
+## 1 Project Title
 
 **Smart Event Management & Ticket Booking System**
 
 ---
 
-# 2.2 Problem Statement
+# 2 Problem Statement
 
 Event organizers require a centralized platform to efficiently manage ticket bookings, attendee registrations, venue operations, and attendee interactions while ensuring smooth event execution. Traditional manual systems often result in booking delays, inefficient attendee management, and difficulties in verifying tickets or analyzing participant interactions.
 
@@ -14,7 +14,7 @@ The Smart Event Management & Ticket Booking System addresses these challenges by
 
 ---
 
-# 2.3 Objectives
+# 3 Objectives
 
 The primary objectives of the project are:
 
@@ -29,7 +29,7 @@ The primary objectives of the project are:
 
 ---
 
-# 2.4 System Overview / Architecture
+# 4 System Overview / Architecture
 
 ## System Architecture
 
@@ -85,7 +85,7 @@ Queue   HashMap  Graph   Stack
 
 ---
 
-# 2.5 Data Structures and Algorithms Used
+# 5 Data Structures and Algorithms Used
 
 | Data Structure / Algorithm | Purpose                           |
 | -------------------------- | --------------------------------- |
@@ -146,7 +146,7 @@ Used to model attendee interactions.
 
 ---
 
-# 2.6 Implementation Approach
+# 6 Implementation Approach
 
 ### Step 1: Event Creation
 
@@ -184,7 +184,7 @@ Used to model attendee interactions.
 
 ---
 
-# 2.7 Time and Space Complexity Analysis
+# 7 Time and Space Complexity Analysis
 
 | Operation          | Data Structure | Time Complexity  |
 | ------------------ | -------------- | ---------------- |
@@ -212,7 +212,7 @@ Used to model attendee interactions.
 
 ---
 
-# 2.8 Execution Steps
+# 8 Execution Steps
 
 ### Step 1
 
@@ -257,7 +257,7 @@ Exit the system.
 
 ---
 
-# 2.9 Sample Inputs and Outputs
+# 9 Sample Inputs and Outputs
 
 ## Example 1: Add Event
 
@@ -350,7 +350,7 @@ BFS Interaction Path:
 
 ---
 
-# 2.10 Screenshots
+# 10 Screenshots
 
 ## Screenshot 1
 
@@ -398,7 +398,7 @@ BFS Interaction Analysis
 
 ---
 
-# 2.11 Results and Observations
+# 11 Results and Observations
 
 ### Results
 
@@ -419,7 +419,7 @@ BFS Interaction Analysis
 
 ---
 
-# 2.12 Conclusion
+# 12 Conclusion
 
 The Smart Event Management & Ticket Booking System successfully demonstrates the practical application of multiple Data Structures and Algorithms in solving real-world event management problems.
 
